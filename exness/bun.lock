@@ -6,6 +6,7 @@
       "dependencies": {
         "es": "^0.8.0",
         "redis": "^5.11.0",
+        "uuid": "^13.0.0",
         "ws": "^8.19.0",
       },
       "devDependencies": {
@@ -41,6 +42,8 @@
     "reqlib": ["reqlib@1.0.13", "", { "dependencies": { "@babel/runtime-corejs3": "^7.14.7" } }, "sha512-rOTp+ANgEDlfMAjN9/0DV2b5Jkx4eD8F/jsWSOphrXzhV8zSiLOKifDXDUOTgxFjlARnUDsUCiL3FKGC6Irm7g=="],
 
     "undici-types": ["undici-types@7.16.0", "", {}, "sha512-Zz+aZWSj8LE6zoxD+xrjh4VfkIG8Ya6LvYkZqtUQGJPZjYl53ypCaUwWqo7eI0x66KBGeRo+mlBEkMSeSZ38Nw=="],
+
+    "uuid": ["uuid@13.0.0", "", { "bin": { "uuid": "dist-node/bin/uuid" } }, "sha512-XQegIaBTVUjSHliKqcnFqYypAd4S+WCYt5NIeRs6w/UAry7z8Y9j5ZwRRL4kzq9U3sD6v+85er9FvkEaBpji2w=="],
 
     "ws": ["ws@8.19.0", "", { "peerDependencies": { "bufferutil": "^4.0.1", "utf-8-validate": ">=5.0.2" }, "optionalPeers": ["bufferutil", "utf-8-validate"] }, "sha512-blAT2mjOEIi0ZzruJfIhb3nps74PRWTCz1IjglWEEpQl5XS/UNama6u2/rjFkDDouqr4L67ry+1aGIALViWjDg=="],
   }
